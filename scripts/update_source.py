@@ -82,8 +82,15 @@ def build_app(app, existing):
         if not asset:
             continue
         url = asset["browser_download_url"]
-        if url in known and known[url].get("size") == asset["size"]:
-            versions.append(known[url])
+        digest = asset.get("digest") or ""
+        asset_sha = digest.split(":", 1)[1] if digest.startswith("sha256:") else None
+        cached = known.get(url)
+        if (
+            cached
+            and cached.get("size") == asset["size"]
+            and (not asset_sha or cached.get("sha256") == asset_sha)
+        ):
+            versions.append(cached)
         else:
             print(f"  reading {url}", file=sys.stderr)
             size, sha, info = read_ipa(url)
