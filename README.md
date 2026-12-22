@@ -12,7 +12,7 @@ A SideStore / AltStore / LiveContainer source for apps I build myself, by OMetaV
 
 | App | Repo |
 | --- | --- |
-| Distra | [OMetaVR/Distra](https://github.com/OMetaVR/Distra) |
+| Distra | [Distra-client/Distra-iOS](https://github.com/Distra-client/Distra-iOS) |
 | uYouEnhanced | [OMetaVR/uYouEnhanced](https://github.com/OMetaVR/uYouEnhanced) |
 | EeveeSpotify | [OMetaVR/EeveeSpotifyReincarnated](https://github.com/OMetaVR/EeveeSpotifyReincarnated) |
 | Feather | [OMetaVR/feather](https://github.com/OMetaVR/feather) |
